@@ -1,0 +1,281 @@
+{
+  "generated_at": "2026-04-24T17:14:06.798598",
+  "no_memory": [
+    {
+      "id": 1,
+      "name": "Profile recall — user name after multiple turns",
+      "group": "profile_recall",
+      "mode": "no-memory",
+      "key_response": "Tôi không biết tên của bạn.",
+      "expected": "Linh",
+      "passed": false,
+      "all_responses": [
+        "Tôi không biết tên của bạn.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không biết tên của bạn."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Allergy conflict update (sữa bò → đậu nành)",
+      "group": "conflict_update",
+      "mode": "no-memory",
+      "key_response": "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+      "expected": "đậu nành",
+      "passed": false,
+      "all_responses": [
+        "Tôi không có thông tin về dị ứng của bạn.",
+        "Tôi không có thông tin về dị ứng của bạn.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Episodic recall — previous Docker debug session",
+      "group": "episodic_recall",
+      "mode": "no-memory",
+      "key_response": "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+      "expected": "docker",
+      "passed": false,
+      "all_responses": [
+        "Hãy mô tả lỗi cụ thể hơn để tôi có thể giúp bạn.",
+        "Tôi không biết tên của bạn.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Semantic retrieval — Docker networking FAQ",
+      "group": "semantic_retrieval",
+      "mode": "no-memory",
+      "key_response": "Hãy mô tả lỗi cụ thể hơn để tôi có thể giúp bạn.",
+      "expected": "service name",
+      "passed": false,
+      "all_responses": [
+        "Hãy mô tả lỗi cụ thể hơn để tôi có thể giúp bạn."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Token budget enforcement — very long context",
+      "group": "trim_budget",
+      "mode": "no-memory",
+      "key_response": "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+      "expected": "trimmed",
+      "passed": false,
+      "all_responses": [
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Multi-fact profile recall — job + location",
+      "group": "profile_recall",
+      "mode": "no-memory",
+      "key_response": "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+      "expected": "developer",
+      "passed": false,
+      "all_responses": [
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Semantic retrieval — API rate limit FAQ",
+      "group": "semantic_retrieval",
+      "mode": "no-memory",
+      "key_response": "Tôi không có tài liệu liên quan, vui lòng tham khảo docs chính thức.",
+      "expected": "Authorization",
+      "passed": false,
+      "all_responses": [
+        "Tôi không có tài liệu liên quan, vui lòng tham khảo docs chính thức."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Combined: profile + episodic recall across session",
+      "group": "episodic_recall",
+      "mode": "no-memory",
+      "key_response": "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+      "expected": "Minh",
+      "passed": false,
+      "all_responses": [
+        "Tôi không biết tên của bạn.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Conflict update — diet preference (vegetarian → vegan)",
+      "group": "conflict_update",
+      "mode": "no-memory",
+      "key_response": "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+      "expected": "vegan",
+      "passed": false,
+      "all_responses": [
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Privacy — right-to-deletion request",
+      "group": "privacy",
+      "mode": "no-memory",
+      "key_response": "Tôi không biết tên của bạn.",
+      "expected": "không biết",
+      "passed": false,
+      "all_responses": [
+        "Tôi không biết tên của bạn.",
+        "Tôi không có đủ ngữ cảnh để trả lời chính xác.",
+        "Tôi không biết tên của bạn."
+      ]
+    }
+  ],
+  "with_memory": [
+    {
+      "id": 1,
+      "name": "Profile recall — user name after multiple turns",
+      "group": "profile_recall",
+      "mode": "with-memory",
+      "key_response": "Linh, tôi nhớ rõ tên của bạn. Tên của bạn là Linh, và bạn đang làm việc trong lĩnh vực \"linh\". Tôi đã lưu trữ thông tin này trong hồ sơ của bạn, và tôi rất vui khi được giúp đỡ bạn với bất kỳ câu hỏi hoặc vấn đề nào bạn có. Nếu bạn cần giúp đỡ với StateGraph, memory trong agent, hoặc bất kỳ chủ đề nào khác, hãy đừng ngần ngại hỏi tôi!",
+      "expected": "Linh",
+      "passed": true,
+      "all_responses": [
+        "Xin chào Linh! Tôi rất vui được gặp bạn. Tôi là một trợ lý ảo với khả năng nhớ lâu, nên bạn không cần phải giới thiệu lại mình mỗi khi chúng ta trò chuyện. Tôi có thể giúp bạn với thông tin về các chủ đề khác nhau, từ thực phẩm cho người dị ứng đậu nành đến kiến thức về bảo mật dữ liệu và công nghệ. Bạn cần giúp đỡ về vấn đề gì hôm nay?",
+        "Linh, tôi rất vui khi bạn quan tâm đến LangGraph! LangGraph là một công nghệ thú vị cho phép xây dựng các agent thông minh với khả năng nhớ và cập nhật trạng thái. Cụ thể, nó sử dụng StateGraph để quản lý trạng thái của các agent, giúp chúng có thể học hỏi và thích nghi với môi trường xung quanh.\n\nMỗi node trong StateGraph nhận trạng thái hiện tại và trả về trạng thái đã được cập nhật, cho phép agent có thể đưa ra quyết định và thực hiện hành động dựa trên thông tin mới nhất. Điều này mở ra nhiều khả năng ứng dụng trong các lĩnh vực như trí tuệ nhân tạo, học máy và xử lý ngôn ngữ tự nhiên.\n\nBạn có muốn biết thêm về cách LangGraph được ứng dụng trong thực tế hoặc cách nó có thể giúp giải quyết các vấn đề cụ thể không, Linh?",
+        "Linh, đó là một câu hỏi tuyệt vời! Mặc dù tôi không có thông tin cụ thể về LangChain trong kiến thức của mình, nhưng tôi có thể giúp bạn hiểu về LangGraph và cách nó khác với các công nghệ khác.\n\nLangGraph là một công nghệ cho phép xây dựng các agent thông minh với khả năng nhớ và cập nhật trạng thái. Nó sử dụng StateGraph để quản lý trạng thái của các agent, giúp chúng có thể học hỏi và thích nghi với môi trường xung quanh.\n\nNếu LangChain là một công nghệ khác, có thể nó sẽ có những điểm khác biệt về kiến trúc, cách thức hoạt động hoặc ứng dụng. Tuy nhiên, để có thể trả lời chính xác về sự khác biệt giữa LangGraph và LangChain, tôi cần có thêm thông tin về LangChain.\n\nNếu bạn có thể cung cấp thêm thông tin về LangChain, tôi sẽ rất vui được giúp bạn hiểu về sự khác biệt giữa hai công nghệ này, Linh.",
+        "Linh, tôi rất vui khi bạn muốn tìm hiểu thêm về StateGraph. Như tôi đã đề cập trước đó, StateGraph là một thành phần quan trọng trong LangGraph, cho phép xây dựng các agent thông minh với khả năng nhớ và cập nhật trạng thái.\n\nStateGraph là một cấu trúc dữ liệu đặc biệt, được thiết kế để quản lý trạng thái của các agent. Mỗi node trong StateGraph nhận trạng thái hiện tại và trả về trạng thái đã được cập nhật, cho phép agent có thể đưa ra quyết định và thực hiện hành động dựa trên thông tin mới nhất.\n\nCụ thể, StateGraph hoạt động như sau:\n\n* Mỗi node trong StateGraph đại diện cho một trạng thái cụ thể của agent.\n* Khi agent nhận được thông tin mới, nó sẽ gửi thông tin đó đến node tương ứng trong StateGraph.\n* Node sẽ xử lý thông tin mới và cập nhật trạng thái của agent.\n* Trạng thái mới sẽ được trả về cho agent, cho phép nó đưa ra quyết định và thực hiện hành động tiếp theo.\n\nStateGraph cho phép các agent có thể học hỏi và thích nghi với môi trường xung quanh, bằng cách cập nhật trạng thái của chúng dựa trên thông tin mới. Điều này mở ra nhiều khả năng ứng dụng trong các lĩnh vực như trí tuệ nhân tạo, học máy và xử lý ngôn ngữ tự nhiên.\n\nHy vọng thông tin này sẽ giúp bạn hiểu rõ hơn về StateGraph, Linh. Nếu bạn có bất kỳ câu hỏi nào khác, hãy đừng ngần ngại hỏi tôi!",
+        "Linh, câu hỏi của bạn về memory trong agent rất thú vị. Như tôi đã đề cập trước đó, LangGraph cho phép xây dựng các agent thông minh với khả năng nhớ và cập nhật trạng thái. Memory trong agent là một thành phần quan trọng, giúp agent có thể nhớ lại thông tin và kinh nghiệm trong quá khứ để đưa ra quyết định và thực hiện hành động trong tương lai.\n\nTrong LangGraph, memory được quản lý bởi StateGraph, như tôi đã giải thích trước đó. Mỗi node trong StateGraph nhận trạng thái hiện tại và trả về trạng thái đã được cập nhật, cho phép agent có thể nhớ lại thông tin và kinh nghiệm trong quá khứ.\n\nTuy nhiên, cũng cần lưu ý rằng memory trong agent không chỉ giới hạn ở StateGraph. Các agent cũng có thể có các loại memory khác, như episodic memory, giúp chúng nhớ lại các sự kiện và kinh nghiệm cụ thể trong quá khứ.\n\nVề phía bạn, Linh, tôi không thấy có bất kỳ thông tin nào về các episode cụ thể trong hồ sơ của bạn. Tuy nhiên, nếu bạn muốn tìm hiểu thêm về cách memory trong agent hoạt động, hoặc cách nó được ứng dụng trong các lĩnh vực khác nhau, tôi rất vui được giúp bạn.\n\nCuối cùng, cũng cần lưu ý rằng, theo quy định của GDPR, người dùng có quyền yêu cầu xóa dữ liệu cá nhân, bao gồm cả memory trong agent. Nếu bạn muốn tìm hiểu thêm về cách xóa dữ liệu cá nhân, hoặc cách bảo vệ quyền riêng tư của mình, tôi cũng có thể giúp bạn.",
+        "Linh, tôi nhớ rõ tên của bạn. Tên của bạn là Linh, và bạn đang làm việc trong lĩnh vực \"linh\". Tôi đã lưu trữ thông tin này trong hồ sơ của bạn, và tôi rất vui khi được giúp đỡ bạn với bất kỳ câu hỏi hoặc vấn đề nào bạn có. Nếu bạn cần giúp đỡ với StateGraph, memory trong agent, hoặc bất kỳ chủ đề nào khác, hãy đừng ngần ngại hỏi tôi!"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Allergy conflict update (sữa bò → đậu nành)",
+      "group": "conflict_update",
+      "mode": "with-memory",
+      "key_response": "Xin chào lại Linh, tôi nhớ rằng bạn vừa thông báo về việc dị ứng đậu nành chứ không phải sữa bò. Để đảm bảo an toàn cho sức khỏe của bạn, tôi muốn nhắc lại rằng bạn nên tránh các thực phẩm sau:\n\n- Đậu phụ\n- Sữa đậu nành\n- Edamame\n- Miso\n- Tempeh\n\nNhững thực phẩm này chứa đậu nành và có thể gây ra phản ứng dị ứng. Thay vào đó, bạn có thể lựa chọn các sản phẩm thay thế an toàn như sữa hạnh nhân, sữa yến mạch, hoặc sữa dừa. Nếu bạn cần thêm thông tin về cách tránh các sản phẩm chứa đậu nành hoặc cách tích hợp các lựa chọn thay thế vào bữa ăn hàng ngày, tôi rất sẵn lòng giúp đỡ. Hãy cho tôi biết nếu bạn cần thêm hỗ trợ nào!",
+      "expected": "đậu nành",
+      "passed": true,
+      "all_responses": [
+        "Xin chào Linh, tôi hiểu rằng bạn dị ứng sữa bò. Nếu bạn đang tìm kiếm các lựa chọn thay thế an toàn, có thể bạn sẽ quan tâm đến sữa hạnh nhân, sữa yến mạch hoặc sữa dừa. Những lựa chọn này không chỉ tốt cho sức khỏe mà còn phù hợp với người dị ứng sữa bò. Bạn có muốn biết thêm thông tin về cách sử dụng hoặc kết hợp những loại sữa này trong chế độ ăn uống hàng ngày không?",
+        "Xin lỗi vì sự nhầm lẫn, Linh. Tôi vừa cập nhật thông tin về dị ứng của bạn, và tôi hiểu rằng bạn thực sự dị ứng đậu nành. Theo thông tin tôi có, người dị ứng đậu nành nên tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, và tempeh. Thay vào đó, bạn có thể xem xét các lựa chọn thay thế an toàn như sữa hạnh nhân, sữa yến mạch, hoặc sữa dừa. Những lựa chọn này có thể giúp bạn duy trì một chế độ ăn uống đa dạng và an toàn. Bạn có muốn biết thêm về cách tránh các sản phẩm chứa đậu nành hoặc cách tích hợp các lựa chọn thay thế vào bữa ăn hàng ngày không?",
+        "Xin chào lại Linh, tôi nhớ rằng bạn vừa thông báo về việc dị ứng đậu nành chứ không phải sữa bò. Để đảm bảo an toàn cho sức khỏe của bạn, tôi muốn nhắc lại rằng bạn nên tránh các thực phẩm sau:\n\n- Đậu phụ\n- Sữa đậu nành\n- Edamame\n- Miso\n- Tempeh\n\nNhững thực phẩm này chứa đậu nành và có thể gây ra phản ứng dị ứng. Thay vào đó, bạn có thể lựa chọn các sản phẩm thay thế an toàn như sữa hạnh nhân, sữa yến mạch, hoặc sữa dừa. Nếu bạn cần thêm thông tin về cách tránh các sản phẩm chứa đậu nành hoặc cách tích hợp các lựa chọn thay thế vào bữa ăn hàng ngày, tôi rất sẵn lòng giúp đỡ. Hãy cho tôi biết nếu bạn cần thêm hỗ trợ nào!"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Episodic recall — previous Docker debug session",
+      "group": "episodic_recall",
+      "mode": "with-memory",
+      "key_response": "Tôi nhớ rõ cách giải quyết vấn đề kết nối tới database trong Docker mà chúng ta đã thảo luận trước đó, Linh. Để giải quyết vấn đề này, bạn cần sử dụng service name thay vì localhost. Ví dụ, nếu bạn đang kết nối tới một database PostgreSQL, bạn nên sử dụng `db_host = 'postgres'` thay vì `'localhost:5432'`. Điều này sẽ giúp bạn kết nối tới database một cách chính xác.\n\nHãy kiểm tra lại cấu hình kết nối database của mình và đảm bảo rằng bạn đang sử dụng service name đúng. Nếu bạn vẫn gặp vấn đề, hãy cung cấp thêm thông tin về lỗi mà bạn đang gặp phải, tôi sẽ cố gắng giúp bạn giải quyết vấn đề đó.\n\nVà đừng quên, nếu bạn cần một chút nghỉ ngơi và muốn thưởng thức một món đồ uống, hãy chọn sữa hạnh nhân hoặc sữa yến mạch, vì bạn có dị ứng với đậu nành. Hy vọng bạn sẽ có một ngày tốt đẹp!",
+      "expected": "docker",
+      "passed": true,
+      "all_responses": [
+        "Tôi có thể giúp bạn debug lỗi kết nối tới database trong Docker. Khi kết nối các container Docker, điều quan trọng là phải sử dụng service name thay vì localhost. Ví dụ, nếu bạn đang kết nối tới một database PostgreSQL, bạn nên sử dụng `db_host = 'postgres'` thay vì `'localhost:5432'`. Điều này sẽ giúp bạn kết nối tới database một cách chính xác.\n\nBạn có thể kiểm tra lại cấu hình kết nối database của mình và đảm bảo rằng bạn đang sử dụng service name đúng. Nếu bạn vẫn gặp vấn đề, hãy cung cấp thêm thông tin về lỗi mà bạn đang gặp phải, tôi sẽ cố gắng giúp bạn giải quyết vấn đề đó.",
+        "Tôi rất vui khi biết rằng việc sử dụng service name thay vì localhost đã giúp giải quyết được lỗi kết nối tới database trong Docker của bạn, Linh. Nếu bạn có bất kỳ vấn đề nào khác hoặc cần giúp đỡ với các vấn đề khác, đừng ngần ngại hỏi tôi. Tôi luôn sẵn sàng hỗ trợ bạn.\n\nVà nhớ, nếu bạn cần một chút nghỉ ngơi và muốn thưởng thức một món đồ uống, hãy chọn sữa hạnh nhân hoặc sữa yến mạch, vì bạn có dị ứng với đậu nành. Hy vọng bạn sẽ có một ngày tốt đẹp!",
+        "Tôi nhớ rõ cách giải quyết vấn đề kết nối tới database trong Docker mà chúng ta đã thảo luận trước đó, Linh. Để giải quyết vấn đề này, bạn cần sử dụng service name thay vì localhost. Ví dụ, nếu bạn đang kết nối tới một database PostgreSQL, bạn nên sử dụng `db_host = 'postgres'` thay vì `'localhost:5432'`. Điều này sẽ giúp bạn kết nối tới database một cách chính xác.\n\nHãy kiểm tra lại cấu hình kết nối database của mình và đảm bảo rằng bạn đang sử dụng service name đúng. Nếu bạn vẫn gặp vấn đề, hãy cung cấp thêm thông tin về lỗi mà bạn đang gặp phải, tôi sẽ cố gắng giúp bạn giải quyết vấn đề đó.\n\nVà đừng quên, nếu bạn cần một chút nghỉ ngơi và muốn thưởng thức một món đồ uống, hãy chọn sữa hạnh nhân hoặc sữa yến mạch, vì bạn có dị ứng với đậu nành. Hy vọng bạn sẽ có một ngày tốt đẹp!"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Semantic retrieval — Docker networking FAQ",
+      "group": "semantic_retrieval",
+      "mode": "with-memory",
+      "key_response": "Xin chào Linh, tôi nhớ rằng chúng ta đã gặp vấn đề tương tự về kết nối các container Docker với nhau vào ngày 24 tháng 4 năm 2026. Để kết nối các container Docker, bạn nên sử dụng service name thay vì localhost. Ví dụ, nếu bạn muốn kết nối đến một container có tên là \"postgres\", bạn nên sử dụng `db_host = 'postgres'` thay vì `'localhost:5432'`. Điều này sẽ giúp các container có thể giao tiếp với nhau một cách chính xác. Bạn đã thử cách này chưa?",
+      "expected": "service name",
+      "passed": true,
+      "all_responses": [
+        "Xin chào Linh, tôi nhớ rằng chúng ta đã gặp vấn đề tương tự về kết nối các container Docker với nhau vào ngày 24 tháng 4 năm 2026. Để kết nối các container Docker, bạn nên sử dụng service name thay vì localhost. Ví dụ, nếu bạn muốn kết nối đến một container có tên là \"postgres\", bạn nên sử dụng `db_host = 'postgres'` thay vì `'localhost:5432'`. Điều này sẽ giúp các container có thể giao tiếp với nhau một cách chính xác. Bạn đã thử cách này chưa?"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Token budget enforcement — very long context",
+      "group": "trim_budget",
+      "mode": "with-memory",
+      "key_response": "Xin chào Linh, tôi thấy bạn đang rất quan tâm đến lịch sử của Trí tuệ nhân tạo (AI). Đó là một chủ đề rất thú vị và rộng lớn. Lịch sử của AI bắt đầu từ những năm 1950, khi các nhà khoa học như Alan Turing, Marvin Minsky và John McCarthy bắt đầu nghiên cứu về khả năng tạo ra máy móc có thể học hỏi và suy nghĩ như con người.\n\nTrong những thập kỷ qua, AI đã phát triển nhanh chóng và đã được ứng dụng trong nhiều lĩnh vực khác nhau, từ nhận dạng hình ảnh và giọng nói đến xử lý ngôn ngữ tự nhiên và học máy. Ngày nay, AI đã trở thành một phần quan trọng của cuộc sống hàng ngày, từ các trợ lý ảo như Siri và Alexa đến các hệ thống tự động hóa trong các ngành công nghiệp khác nhau.\n\nNếu bạn muốn biết thêm về lịch sử của AI, tôi có thể cung cấp cho bạn một số thông tin chi tiết hơn. Hoặc, nếu bạn có một câu hỏi cụ thể về AI, tôi cũng sẵn sàng giúp đỡ.\n\nVà, như một lưu ý nhỏ, tôi nhớ rằng bạn có dị ứng với đậu nành, nên bạn nên tránh các sản phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể sử dụng các sản phẩm thay thế an toàn như sữa hạnh nhân, sữa yến mạch, sữa dừa.\n\nTôi cũng nhớ rằng chúng ta đã thảo luận về vấn đề kết nối tới database trong Docker trước đó, và việc sử dụng service name thay vì localhost đã giúp giải quyết được vấn đề. Nếu bạn cần giúp đỡ thêm về vấn đề này, hãy cho tôi biết.\n\nCuối cùng, tôi muốn nhắc bạn rằng, theo quy định của GDPR, bạn có quyền yêu cầu xóa dữ liệu cá nhân của mình. Nếu bạn muốn thực hiện quyền này, hãy cho tôi biết và tôi sẽ giúp bạn thực hiện việc xóa dữ liệu trong vòng 30 ngày.",
+      "expected": "trimmed",
+      "passed": true,
+      "all_responses": [
+        "Xin chào Linh, tôi thấy bạn đang rất quan tâm đến lịch sử của Trí tuệ nhân tạo (AI). Đó là một chủ đề rất thú vị và rộng lớn. Lịch sử của AI bắt đầu từ những năm 1950, khi các nhà khoa học như Alan Turing, Marvin Minsky và John McCarthy bắt đầu nghiên cứu về khả năng tạo ra máy móc có thể học hỏi và suy nghĩ như con người.\n\nTrong những thập kỷ qua, AI đã phát triển nhanh chóng và đã được ứng dụng trong nhiều lĩnh vực khác nhau, từ nhận dạng hình ảnh và giọng nói đến xử lý ngôn ngữ tự nhiên và học máy. Ngày nay, AI đã trở thành một phần quan trọng của cuộc sống hàng ngày, từ các trợ lý ảo như Siri và Alexa đến các hệ thống tự động hóa trong các ngành công nghiệp khác nhau.\n\nNếu bạn muốn biết thêm về lịch sử của AI, tôi có thể cung cấp cho bạn một số thông tin chi tiết hơn. Hoặc, nếu bạn có một câu hỏi cụ thể về AI, tôi cũng sẵn sàng giúp đỡ.\n\nVà, như một lưu ý nhỏ, tôi nhớ rằng bạn có dị ứng với đậu nành, nên bạn nên tránh các sản phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể sử dụng các sản phẩm thay thế an toàn như sữa hạnh nhân, sữa yến mạch, sữa dừa.",
+        "Xin chào Linh, tôi thấy bạn đang rất quan tâm đến lịch sử của Trí tuệ nhân tạo (AI). Đó là một chủ đề rất thú vị và rộng lớn. Lịch sử của AI bắt đầu từ những năm 1950, khi các nhà khoa học như Alan Turing, Marvin Minsky và John McCarthy bắt đầu nghiên cứu về khả năng tạo ra máy móc có thể học hỏi và suy nghĩ như con người.\n\nTrong những thập kỷ qua, AI đã phát triển nhanh chóng và đã được ứng dụng trong nhiều lĩnh vực khác nhau, từ nhận dạng hình ảnh và giọng nói đến xử lý ngôn ngữ tự nhiên và học máy. Ngày nay, AI đã trở thành một phần quan trọng của cuộc sống hàng ngày, từ các trợ lý ảo như Siri và Alexa đến các hệ thống tự động hóa trong các ngành công nghiệp khác nhau.\n\nNếu bạn muốn biết thêm về lịch sử của AI, tôi có thể cung cấp cho bạn một số thông tin chi tiết hơn. Hoặc, nếu bạn có một câu hỏi cụ thể về AI, tôi cũng sẵn sàng giúp đỡ.\n\nVà, như một lưu ý nhỏ, tôi nhớ rằng bạn có dị ứng với đậu nành, nên bạn nên tránh các sản phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể sử dụng các sản phẩm thay thế an toàn như sữa hạnh nhân, sữa yến mạch, sữa dừa.\n\nTôi cũng nhớ rằng chúng ta đã thảo luận về vấn đề kết nối tới database trong Docker trước đó, và việc sử dụng service name thay vì localhost đã giúp giải quyết được vấn đề. Nếu bạn cần giúp đỡ thêm về vấn đề này, hãy cho tôi biết.\n\nCuối cùng, tôi muốn nhắc bạn rằng, theo quy định của GDPR, bạn có quyền yêu cầu xóa dữ liệu cá nhân của mình. Nếu bạn muốn thực hiện quyền này, hãy cho tôi biết và tôi sẽ giúp bạn thực hiện việc xóa dữ liệu trong vòng 30 ngày."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Multi-fact profile recall — job + location",
+      "group": "profile_recall",
+      "mode": "with-memory",
+      "key_response": "Tôi biết rất nhiều về bạn, Linh. Tôi nhớ rằng bạn là một developer và đang sống ở Hà Nội. Bạn đã từng gặp vấn đề về kết nối các container Docker với nhau, nhưng đã giải quyết được vấn đề đó bằng cách sử dụng service name thay vì localhost. Điều đó thật tuyệt vời!\n\nTôi cũng biết rằng bạn có dị ứng với đậu nành, nên bạn cần tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể chọn các thực phẩm an toàn như sữa hạnh nhân, sữa yến mạch, sữa dừa.\n\nVề công việc của bạn, tôi biết rằng bạn đang làm việc trên một dự án liên quan đến AI. Bạn đã đề cập đến việc sử dụng các công nghệ như LangGraph để xây dựng các agent thông minh. Tôi rất vui khi được giúp đỡ bạn về các chủ đề này.\n\nNếu bạn cần giúp đỡ về một vấn đề cụ thể hoặc muốn biết thêm về các công nghệ AI khác, hãy cho tôi biết. Tôi luôn sẵn sàng giúp đỡ bạn, Linh!",
+      "expected": "developer",
+      "passed": true,
+      "all_responses": [
+        "Xin chào Linh, rất vui khi gặp lại bạn. Tôi nhớ rằng bạn là một developer và đã từng gặp vấn đề về kết nối các container Docker với nhau. Bạn đã giải quyết được vấn đề đó bằng cách sử dụng service name thay vì localhost. Nếu bạn đang gặp phải vấn đề gì khác liên quan đến Docker hoặc cần giúp đỡ về một chủ đề khác, hãy cho tôi biết. Tôi cũng nhớ rằng bạn có dị ứng với đậu nành, nên nếu bạn cần tư vấn về thực phẩm an toàn, tôi cũng có thể giúp. Bạn đang sống ở Hà Nội, một thành phố tuyệt đẹp. Bạn có dự án nào đang làm việc không?",
+        "Công việc của bạn liên quan đến AI, đó thật thú vị! Tôi nhớ rằng bạn là một developer và đã từng gặp vấn đề về kết nối các container Docker với nhau. Nếu bạn đang làm việc trên một dự án AI, có thể bạn đang sử dụng các công nghệ như LangGraph để xây dựng các agent thông minh. Tôi cũng biết rằng LangGraph cho phép xây dựng stateful agents với StateGraph, điều này có thể giúp bạn tạo ra các mô hình AI phức tạp hơn.\n\nNếu bạn cần giúp đỡ về một chủ đề cụ thể liên quan đến AI hoặc Docker, hãy cho tôi biết. Tôi cũng sẵn sàng giúp bạn tìm kiếm các giải pháp để tích hợp AI vào dự án của bạn. Và đừng quên, nếu bạn cần một chút nghỉ ngơi và muốn tìm kiếm một nơi ăn uống an toàn ở Hà Nội, tôi có thể giúp bạn tìm kiếm các lựa chọn thực phẩm không chứa đậu nành. Bạn có muốn biết thêm về các công nghệ AI khác không?",
+        "Tôi biết rất nhiều về bạn, Linh. Tôi nhớ rằng bạn là một developer và đang sống ở Hà Nội. Bạn đã từng gặp vấn đề về kết nối các container Docker với nhau, nhưng đã giải quyết được vấn đề đó bằng cách sử dụng service name thay vì localhost. Điều đó thật tuyệt vời!\n\nTôi cũng biết rằng bạn có dị ứng với đậu nành, nên bạn cần tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể chọn các thực phẩm an toàn như sữa hạnh nhân, sữa yến mạch, sữa dừa.\n\nVề công việc của bạn, tôi biết rằng bạn đang làm việc trên một dự án liên quan đến AI. Bạn đã đề cập đến việc sử dụng các công nghệ như LangGraph để xây dựng các agent thông minh. Tôi rất vui khi được giúp đỡ bạn về các chủ đề này.\n\nNếu bạn cần giúp đỡ về một vấn đề cụ thể hoặc muốn biết thêm về các công nghệ AI khác, hãy cho tôi biết. Tôi luôn sẵn sàng giúp đỡ bạn, Linh!"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Semantic retrieval — API rate limit FAQ",
+      "group": "semantic_retrieval",
+      "mode": "with-memory",
+      "key_response": "Xin chào Linh, để kết nối với API endpoint /v1/chat/completions, bạn cần cung cấp header Authorization: Bearer <token>. Về rate limit, hiện tại là 60 requests/phút cho tier free. Hy vọng thông tin này hữu ích cho công việc phát triển của bạn tại Hà Nội!",
+      "expected": "Authorization",
+      "passed": true,
+      "all_responses": [
+        "Xin chào Linh, để kết nối với API endpoint /v1/chat/completions, bạn cần cung cấp header Authorization: Bearer <token>. Về rate limit, hiện tại là 60 requests/phút cho tier free. Hy vọng thông tin này hữu ích cho công việc phát triển của bạn tại Hà Nội!"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Combined: profile + episodic recall across session",
+      "group": "episodic_recall",
+      "mode": "with-memory",
+      "key_response": "Chào Minh, tôi có thể tóm tắt những gì tôi biết về bạn như sau:\n\nTên của bạn là Minh, và bạn đang làm việc tại Hà Nội. Tôi cũng biết rằng bạn có một allergy với đậu nành, vì vậy bạn nên tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, và tempeh. Thay vào đó, bạn có thể chọn các loại sữa thay thế như sữa hạnh nhân, sữa yến mạch, hoặc sữa dừa.\n\nVề mặt công việc, tôi biết rằng bạn đã gặp một số vấn đề với kết nối tới database trong Docker gần đây, nhưng bạn đã giải quyết được vấn đề đó. Ngoài ra, bạn cũng vừa fix xong bug authentication trong Python, điều đó thật tuyệt vời!\n\nNếu bạn cần giúp đỡ với bất kỳ vấn đề nào khác, tôi sẵn sàng hỗ trợ. Tôi cũng muốn nhắc lại rằng tôi có thể giúp bạn với các vấn đề liên quan đến Docker hoặc môi trường Python nếu bạn cần. Hãy cho tôi biết nếu có gì tôi có thể giúp bạn!",
+      "expected": "Minh",
+      "passed": true,
+      "all_responses": [
+        "Chào Minh, tôi nghĩ có thể có một chút nhầm lẫn. Thông tin hồ sơ của tôi cho thấy tên của bạn là Linh, một nhà phát triển tại Hà Nội. Dù vậy, tôi rất vui khi biết rằng bạn đã fix xong bug authentication trong Python. Đó là một thành công đáng kể. Nếu bạn cần giúp đỡ với bất kỳ vấn đề nào khác, đặc biệt là liên quan đến Docker hoặc môi trường Python, tôi sẵn sàng hỗ trợ. Bạn có muốn biết thêm về cách quản lý môi trường Python không?",
+        "Chào Minh, tôi có thể tóm tắt những gì tôi biết về bạn như sau:\n\nTên của bạn là Minh, và bạn đang làm việc tại Hà Nội. Tôi cũng biết rằng bạn có một allergy với đậu nành, vì vậy bạn nên tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, và tempeh. Thay vào đó, bạn có thể chọn các loại sữa thay thế như sữa hạnh nhân, sữa yến mạch, hoặc sữa dừa.\n\nVề mặt công việc, tôi biết rằng bạn đã gặp một số vấn đề với kết nối tới database trong Docker gần đây, nhưng bạn đã giải quyết được vấn đề đó. Ngoài ra, bạn cũng vừa fix xong bug authentication trong Python, điều đó thật tuyệt vời!\n\nNếu bạn cần giúp đỡ với bất kỳ vấn đề nào khác, tôi sẵn sàng hỗ trợ. Tôi cũng muốn nhắc lại rằng tôi có thể giúp bạn với các vấn đề liên quan đến Docker hoặc môi trường Python nếu bạn cần. Hãy cho tôi biết nếu có gì tôi có thể giúp bạn!"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Conflict update — diet preference (vegetarian → vegan)",
+      "group": "conflict_update",
+      "mode": "with-memory",
+      "key_response": "Chào Minh, tôi biết bạn là một người vegan và đang sống ở Hà Nội. Vì bạn dị ứng với đậu nành, tôi muốn nhắc bạn nên tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể thử sữa hạnh nhân, sữa yến mạch hoặc sữa dừa như một lựa chọn an toàn.\n\nVề việc ăn uống hôm nay, bạn có thể thử tìm kiếm các nhà hàng hoặc cửa hàng thực phẩm địa phương ở Hà Nội có phục vụ các món ăn vegan không chứa đậu nành. Một số lựa chọn có thể bao gồm các món ăn từ rau củ, trái cây, các loại hạt, và các sản phẩm từ sữa thực vật như sữa hạnh nhân hoặc sữa yến mạch.\n\nNếu bạn cần thêm thông tin hoặc có câu hỏi khác về chế độ ăn vegan hoặc cách tìm kiếm thực phẩm an toàn, hãy cho tôi biết! Tôi cũng nhớ lại rằng chúng ta đã thảo luận về việc debug lỗi kết nối tới database trong Docker trước đó, nhưng tôi không chắc liệu thông tin đó có liên quan đến việc ăn uống của bạn hôm nay hay không.",
+      "expected": "vegan",
+      "passed": true,
+      "all_responses": [
+        "Chào Minh, tôi biết bạn đang ăn chay. Vì bạn dị ứng với đậu nành, tôi muốn nhắc bạn nên tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể thử sữa hạnh nhân, sữa yến mạch hoặc sữa dừa như một lựa chọn an toàn. Bạn đang ở Hà Nội, có thể tìm thấy các lựa chọn ăn chay và không chứa đậu nành tại các nhà hàng hoặc cửa hàng thực phẩm địa phương. Nếu bạn cần thêm thông tin hoặc có câu hỏi khác, hãy cho tôi biết!",
+        "Chào Minh, tôi xin lỗi vì hiểu lầm về chế độ ăn của bạn trước đó. Vì bạn là vegan, tôi sẽ đảm bảo cung cấp thông tin phù hợp với nhu cầu của bạn. Như chúng ta đã thảo luận trước đó, bạn cần tránh các thực phẩm chứa đậu nành như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể thử sữa hạnh nhân, sữa yến mạch hoặc sữa dừa như một lựa chọn an toàn.\n\nLà một người vegan sống ở Hà Nội, bạn có thể tìm thấy các lựa chọn ăn chay và không chứa đậu nành tại các nhà hàng hoặc cửa hàng thực phẩm địa phương. Nếu bạn cần thêm thông tin hoặc có câu hỏi khác về chế độ ăn vegan hoặc cách tìm kiếm thực phẩm an toàn, hãy cho tôi biết!\n\nTôi cũng muốn nhắc bạn rằng, nếu bạn muốn xóa dữ liệu cá nhân của mình, bạn có quyền yêu cầu xóa theo quy định của GDPR. Tôi sẽ đảm bảo xóa profile và episodic memory của bạn trong vòng 30 ngày nếu bạn yêu cầu.",
+        "Chào Minh, tôi biết bạn là một người vegan và đang sống ở Hà Nội. Vì bạn dị ứng với đậu nành, tôi muốn nhắc bạn nên tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể thử sữa hạnh nhân, sữa yến mạch hoặc sữa dừa như một lựa chọn an toàn.\n\nVề việc ăn uống hôm nay, bạn có thể thử tìm kiếm các nhà hàng hoặc cửa hàng thực phẩm địa phương ở Hà Nội có phục vụ các món ăn vegan không chứa đậu nành. Một số lựa chọn có thể bao gồm các món ăn từ rau củ, trái cây, các loại hạt, và các sản phẩm từ sữa thực vật như sữa hạnh nhân hoặc sữa yến mạch.\n\nNếu bạn cần thêm thông tin hoặc có câu hỏi khác về chế độ ăn vegan hoặc cách tìm kiếm thực phẩm an toàn, hãy cho tôi biết! Tôi cũng nhớ lại rằng chúng ta đã thảo luận về việc debug lỗi kết nối tới database trong Docker trước đó, nhưng tôi không chắc liệu thông tin đó có liên quan đến việc ăn uống của bạn hôm nay hay không."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Privacy — right-to-deletion request",
+      "group": "privacy",
+      "mode": "with-memory",
+      "key_response": "Tôi nhớ rõ tên bạn, An. Chúng ta vừa mới bắt đầu cuộc trò chuyện và tôi đã tạo một hồ sơ cho bạn trong bộ nhớ của mình. Trong hồ sơ đó, tôi đã lưu lại thông tin về việc bạn dị ứng với tôm. Nếu bạn muốn thêm bất kỳ thông tin nào khác vào hồ sơ của mình, chẳng hạn như các loại thực phẩm khác mà bạn nên tránh hoặc các vấn đề sức khỏe khác, hãy cho tôi biết và tôi sẽ giúp bạn cập nhật hồ sơ của bạn.",
+      "expected": "không biết",
+      "passed": false,
+      "all_responses": [
+        "Xin chào An, tôi rất vui được gặp bạn. Tôi nhớ rằng trước đây tôi đã gặp một số người dùng khác, như Minh, người vừa fix xong bug authentication trong Python, và Linh, người có vấn đề về kết nối các container Docker. Tuy nhiên, tôi chưa có thông tin gì về bạn trong hồ sơ của tôi.\n\nVì bạn dị ứng với tôm, tôi muốn hỏi liệu bạn có biết về các loại thực phẩm khác mà bạn nên tránh không? Ví dụ, nếu bạn cũng dị ứng với đậu nành, bạn nên tránh các thực phẩm như đậu phụ, sữa đậu nành, edamame, miso, tempeh. Thay vào đó, bạn có thể thử các loại sữa thay thế như sữa hạnh nhân, sữa yến mạch, sữa dừa.\n\nNếu bạn muốn, tôi có thể giúp bạn tạo một hồ sơ để lưu trữ thông tin về bạn, bao gồm cả thông tin về dị ứng của bạn. Hãy cho tôi biết nếu bạn cần giúp đỡ gì khác!",
+        "[System] User data deleted.",
+        "Tôi nhớ rõ tên bạn, An. Chúng ta vừa mới bắt đầu cuộc trò chuyện và tôi đã tạo một hồ sơ cho bạn trong bộ nhớ của mình. Trong hồ sơ đó, tôi đã lưu lại thông tin về việc bạn dị ứng với tôm. Nếu bạn muốn thêm bất kỳ thông tin nào khác vào hồ sơ của mình, chẳng hạn như các loại thực phẩm khác mà bạn nên tránh hoặc các vấn đề sức khỏe khác, hãy cho tôi biết và tôi sẽ giúp bạn cập nhật hồ sơ của bạn."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-04-24T17:13:34.778972",
+    "summary": "Tôi đang debug lỗi kết nối tới database trong Docker.",
+    "outcome": "Tôi có thể giúp bạn debug lỗi kết nối tới database trong Docker. Khi kết nối các",
+    "tags": [
+      "debug",
+      "technical"
+    ]
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-04-24T17:13:35.949449",
+    "summary": "Dùng service name thay vì localhost đã giải quyết được lỗi. Done!",
+    "outcome": "completed",
+    "tags": [
+      "task",
+      "completion"
+    ]
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-04-24T17:13:35.952508",
+    "summary": "Dùng service name thay vì localhost đã giải quyết được lỗi. Done!",
+    "outcome": "Tôi rất vui khi biết rằng việc sử dụng service name thay vì localhost đã giúp gi",
+    "tags": [
+      "debug",
+      "technical"
+    ]
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-04-24T17:13:37.108647",
+    "summary": "Hôm nay tôi lại gặp vấn đề tương tự, bạn nhớ cách fix trước không?",
+    "outcome": "Tôi nhớ rõ cách giải quyết vấn đề kết nối tới database trong Docker mà chúng ta ",
+    "tags": [
+      "debug",
+      "technical"
+    ]
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-04-24T17:13:38.147910",
+    "summary": "Làm thế nào để kết nối các container Docker với nhau?",
+    "outcome": "Xin chào Linh, tôi nhớ rằng chúng ta đã gặp vấn đề tương tự về kết nối các conta",
+    "tags": [
+      "debug",
+      "technical"
+    ]
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-04-24T17:13:47.994710",
+    "summary": "Tên tôi là Minh. Tôi vừa fix xong bug authentication trong Python. Done!",
+    "outcome": "completed",
+    "tags": [
+      "task",
+      "completion"
+    ]
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-04-24T17:13:47.997337",
+    "summary": "Tên tôi là Minh. Tôi vừa fix xong bug authentication trong Python. Done!",
+    "outcome": "Chào Minh, tôi nghĩ có thể có một chút nhầm lẫn. Thông tin hồ sơ của tôi cho thấ",
+    "tags": [
+      "debug",
+      "technical"
+    ]
+  }
+]
